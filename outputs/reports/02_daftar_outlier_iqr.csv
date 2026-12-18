@@ -1,0 +1,5 @@
+scale_key,method_col,method_label,run_number,value_ms,lower_fence,upper_fence,direction
+skala1_100k,For_Loop_ms,For-Loop Native,19,12.6,13.028749999999999,16.33875,Lower
+skala2_1m,For_Loop_ms,For-Loop Native,9,123.84,141.8725,159.53249999999997,Lower
+skala2_1m,For_Loop_ms,For-Loop Native,16,138.56,141.8725,159.53249999999997,Lower
+skala2_1m,For_Loop_ms,For-Loop Native,17,138.71,141.8725,159.53249999999997,Lower

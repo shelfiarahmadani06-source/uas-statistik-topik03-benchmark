@@ -1,0 +1,181 @@
+Run,Method_Column,Execution_Time_ms,Scale_Key,Scale_Label,Scale_Short,N_Elements,Method_Label,Method_Short
+1,For_Loop_ms,13.87,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,For-Loop Native,For-Loop
+2,For_Loop_ms,14.42,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,For-Loop Native,For-Loop
+3,For_Loop_ms,14.6,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,For-Loop Native,For-Loop
+4,For_Loop_ms,14.67,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,For-Loop Native,For-Loop
+5,For_Loop_ms,14.33,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,For-Loop Native,For-Loop
+6,For_Loop_ms,14.25,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,For-Loop Native,For-Loop
+7,For_Loop_ms,14.9,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,For-Loop Native,For-Loop
+8,For_Loop_ms,14.59,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,For-Loop Native,For-Loop
+9,For_Loop_ms,15.43,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,For-Loop Native,For-Loop
+10,For_Loop_ms,14.9,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,For-Loop Native,For-Loop
+11,For_Loop_ms,14.53,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,For-Loop Native,For-Loop
+12,For_Loop_ms,14.73,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,For-Loop Native,For-Loop
+13,For_Loop_ms,15.4,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,For-Loop Native,For-Loop
+14,For_Loop_ms,15.15,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,For-Loop Native,For-Loop
+15,For_Loop_ms,13.84,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,For-Loop Native,For-Loop
+16,For_Loop_ms,14.49,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,For-Loop Native,For-Loop
+17,For_Loop_ms,15.83,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,For-Loop Native,For-Loop
+18,For_Loop_ms,14.84,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,For-Loop Native,For-Loop
+19,For_Loop_ms,12.6,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,For-Loop Native,For-Loop
+20,For_Loop_ms,14.22,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,For-Loop Native,For-Loop
+21,For_Loop_ms,15.11,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,For-Loop Native,For-Loop
+22,For_Loop_ms,15.83,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,For-Loop Native,For-Loop
+23,For_Loop_ms,15.33,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,For-Loop Native,For-Loop
+24,For_Loop_ms,13.56,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,For-Loop Native,For-Loop
+25,For_Loop_ms,14.49,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,For-Loop Native,For-Loop
+26,For_Loop_ms,14.97,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,For-Loop Native,For-Loop
+27,For_Loop_ms,15.22,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,For-Loop Native,For-Loop
+28,For_Loop_ms,13.91,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,For-Loop Native,For-Loop
+29,For_Loop_ms,13.72,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,For-Loop Native,For-Loop
+30,For_Loop_ms,15.06,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,For-Loop Native,For-Loop
+1,List_Comprehension_ms,12.2,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,List Comprehension,List Comp
+2,List_Comprehension_ms,10.71,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,List Comprehension,List Comp
+3,List_Comprehension_ms,11.19,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,List Comprehension,List Comp
+4,List_Comprehension_ms,10.86,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,List Comprehension,List Comp
+5,List_Comprehension_ms,11.14,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,List Comprehension,List Comp
+6,List_Comprehension_ms,10.19,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,List Comprehension,List Comp
+7,List_Comprehension_ms,10.44,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,List Comprehension,List Comp
+8,List_Comprehension_ms,10.15,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,List Comprehension,List Comp
+9,List_Comprehension_ms,11.15,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,List Comprehension,List Comp
+10,List_Comprehension_ms,12.18,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,List Comprehension,List Comp
+11,List_Comprehension_ms,11.15,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,List Comprehension,List Comp
+12,List_Comprehension_ms,11.02,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,List Comprehension,List Comp
+13,List_Comprehension_ms,10.74,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,List Comprehension,List Comp
+14,List_Comprehension_ms,10.63,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,List Comprehension,List Comp
+15,List_Comprehension_ms,12.33,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,List Comprehension,List Comp
+16,List_Comprehension_ms,11.38,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,List Comprehension,List Comp
+17,List_Comprehension_ms,11.16,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,List Comprehension,List Comp
+18,List_Comprehension_ms,11.7,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,List Comprehension,List Comp
+19,List_Comprehension_ms,10.04,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,List Comprehension,List Comp
+20,List_Comprehension_ms,10.81,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,List Comprehension,List Comp
+21,List_Comprehension_ms,11.33,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,List Comprehension,List Comp
+22,List_Comprehension_ms,11.86,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,List Comprehension,List Comp
+23,List_Comprehension_ms,11.37,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,List Comprehension,List Comp
+24,List_Comprehension_ms,11.49,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,List Comprehension,List Comp
+25,List_Comprehension_ms,11.27,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,List Comprehension,List Comp
+26,List_Comprehension_ms,10.55,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,List Comprehension,List Comp
+27,List_Comprehension_ms,10.8,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,List Comprehension,List Comp
+28,List_Comprehension_ms,10.65,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,List Comprehension,List Comp
+29,List_Comprehension_ms,10.91,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,List Comprehension,List Comp
+30,List_Comprehension_ms,10.39,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,List Comprehension,List Comp
+1,NumPy_Vectorized_ms,0.439,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,NumPy Vectorized,NumPy
+2,NumPy_Vectorized_ms,0.379,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,NumPy Vectorized,NumPy
+3,NumPy_Vectorized_ms,0.422,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,NumPy Vectorized,NumPy
+4,NumPy_Vectorized_ms,0.433,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,NumPy Vectorized,NumPy
+5,NumPy_Vectorized_ms,0.503,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,NumPy Vectorized,NumPy
+6,NumPy_Vectorized_ms,0.423,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,NumPy Vectorized,NumPy
+7,NumPy_Vectorized_ms,0.339,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,NumPy Vectorized,NumPy
+8,NumPy_Vectorized_ms,0.51,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,NumPy Vectorized,NumPy
+9,NumPy_Vectorized_ms,0.467,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,NumPy Vectorized,NumPy
+10,NumPy_Vectorized_ms,0.432,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,NumPy Vectorized,NumPy
+11,NumPy_Vectorized_ms,0.379,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,NumPy Vectorized,NumPy
+12,NumPy_Vectorized_ms,0.409,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,NumPy Vectorized,NumPy
+13,NumPy_Vectorized_ms,0.463,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,NumPy Vectorized,NumPy
+14,NumPy_Vectorized_ms,0.522,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,NumPy Vectorized,NumPy
+15,NumPy_Vectorized_ms,0.482,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,NumPy Vectorized,NumPy
+16,NumPy_Vectorized_ms,0.501,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,NumPy Vectorized,NumPy
+17,NumPy_Vectorized_ms,0.448,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,NumPy Vectorized,NumPy
+18,NumPy_Vectorized_ms,0.403,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,NumPy Vectorized,NumPy
+19,NumPy_Vectorized_ms,0.372,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,NumPy Vectorized,NumPy
+20,NumPy_Vectorized_ms,0.481,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,NumPy Vectorized,NumPy
+21,NumPy_Vectorized_ms,0.35,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,NumPy Vectorized,NumPy
+22,NumPy_Vectorized_ms,0.434,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,NumPy Vectorized,NumPy
+23,NumPy_Vectorized_ms,0.514,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,NumPy Vectorized,NumPy
+24,NumPy_Vectorized_ms,0.483,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,NumPy Vectorized,NumPy
+25,NumPy_Vectorized_ms,0.374,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,NumPy Vectorized,NumPy
+26,NumPy_Vectorized_ms,0.492,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,NumPy Vectorized,NumPy
+27,NumPy_Vectorized_ms,0.383,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,NumPy Vectorized,NumPy
+28,NumPy_Vectorized_ms,0.354,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,NumPy Vectorized,NumPy
+29,NumPy_Vectorized_ms,0.412,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,NumPy Vectorized,NumPy
+30,NumPy_Vectorized_ms,0.413,skala1_100k,Skala 1 (N = 100.000),N = 100.000,100000,NumPy Vectorized,NumPy
+1,For_Loop_ms,155.59,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,For-Loop Native,For-Loop
+2,For_Loop_ms,152.31,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,For-Loop Native,For-Loop
+3,For_Loop_ms,155.15,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,For-Loop Native,For-Loop
+4,For_Loop_ms,143.47,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,For-Loop Native,For-Loop
+5,For_Loop_ms,153.1,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,For-Loop Native,For-Loop
+6,For_Loop_ms,155.41,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,For-Loop Native,For-Loop
+7,For_Loop_ms,153.11,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,For-Loop Native,For-Loop
+8,For_Loop_ms,146.87,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,For-Loop Native,For-Loop
+9,For_Loop_ms,123.84,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,For-Loop Native,For-Loop
+10,For_Loop_ms,151.82,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,For-Loop Native,For-Loop
+11,For_Loop_ms,148.95,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,For-Loop Native,For-Loop
+12,For_Loop_ms,145.8,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,For-Loop Native,For-Loop
+13,For_Loop_ms,153.26,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,For-Loop Native,For-Loop
+14,For_Loop_ms,149.93,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,For-Loop Native,For-Loop
+15,For_Loop_ms,149.53,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,For-Loop Native,For-Loop
+16,For_Loop_ms,138.56,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,For-Loop Native,For-Loop
+17,For_Loop_ms,138.71,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,For-Loop Native,For-Loop
+18,For_Loop_ms,150.61,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,For-Loop Native,For-Loop
+19,For_Loop_ms,148.69,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,For-Loop Native,For-Loop
+20,For_Loop_ms,149.1,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,For-Loop Native,For-Loop
+21,For_Loop_ms,149.28,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,For-Loop Native,For-Loop
+22,For_Loop_ms,150.87,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,For-Loop Native,For-Loop
+23,For_Loop_ms,148.43,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,For-Loop Native,For-Loop
+24,For_Loop_ms,149.23,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,For-Loop Native,For-Loop
+25,For_Loop_ms,149.86,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,For-Loop Native,For-Loop
+26,For_Loop_ms,154.24,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,For-Loop Native,For-Loop
+27,For_Loop_ms,144.85,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,For-Loop Native,For-Loop
+28,For_Loop_ms,153.31,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,For-Loop Native,For-Loop
+29,For_Loop_ms,152.34,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,For-Loop Native,For-Loop
+30,For_Loop_ms,148.89,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,For-Loop Native,For-Loop
+1,List_Comprehension_ms,110.07,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,List Comprehension,List Comp
+2,List_Comprehension_ms,114.21,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,List Comprehension,List Comp
+3,List_Comprehension_ms,116.63,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,List Comprehension,List Comp
+4,List_Comprehension_ms,107.13,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,List Comprehension,List Comp
+5,List_Comprehension_ms,112.7,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,List Comprehension,List Comp
+6,List_Comprehension_ms,112.72,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,List Comprehension,List Comp
+7,List_Comprehension_ms,109.16,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,List Comprehension,List Comp
+8,List_Comprehension_ms,109.37,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,List Comprehension,List Comp
+9,List_Comprehension_ms,104.8,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,List Comprehension,List Comp
+10,List_Comprehension_ms,106.99,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,List Comprehension,List Comp
+11,List_Comprehension_ms,104.87,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,List Comprehension,List Comp
+12,List_Comprehension_ms,109.38,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,List Comprehension,List Comp
+13,List_Comprehension_ms,109.66,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,List Comprehension,List Comp
+14,List_Comprehension_ms,109.75,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,List Comprehension,List Comp
+15,List_Comprehension_ms,114.22,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,List Comprehension,List Comp
+16,List_Comprehension_ms,111.48,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,List Comprehension,List Comp
+17,List_Comprehension_ms,108.83,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,List Comprehension,List Comp
+18,List_Comprehension_ms,108.86,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,List Comprehension,List Comp
+19,List_Comprehension_ms,106.86,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,List Comprehension,List Comp
+20,List_Comprehension_ms,111.44,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,List Comprehension,List Comp
+21,List_Comprehension_ms,111.35,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,List Comprehension,List Comp
+22,List_Comprehension_ms,120.35,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,List Comprehension,List Comp
+23,List_Comprehension_ms,119.92,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,List Comprehension,List Comp
+24,List_Comprehension_ms,119.64,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,List Comprehension,List Comp
+25,List_Comprehension_ms,122.59,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,List Comprehension,List Comp
+26,List_Comprehension_ms,106.44,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,List Comprehension,List Comp
+27,List_Comprehension_ms,115.7,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,List Comprehension,List Comp
+28,List_Comprehension_ms,116.13,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,List Comprehension,List Comp
+29,List_Comprehension_ms,114.73,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,List Comprehension,List Comp
+30,List_Comprehension_ms,122.82,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,List Comprehension,List Comp
+1,NumPy_Vectorized_ms,4.68,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,NumPy Vectorized,NumPy
+2,NumPy_Vectorized_ms,4.15,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,NumPy Vectorized,NumPy
+3,NumPy_Vectorized_ms,4.04,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,NumPy Vectorized,NumPy
+4,NumPy_Vectorized_ms,3.44,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,NumPy Vectorized,NumPy
+5,NumPy_Vectorized_ms,3.44,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,NumPy Vectorized,NumPy
+6,NumPy_Vectorized_ms,4.06,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,NumPy Vectorized,NumPy
+7,NumPy_Vectorized_ms,3.79,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,NumPy Vectorized,NumPy
+8,NumPy_Vectorized_ms,3.37,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,NumPy Vectorized,NumPy
+9,NumPy_Vectorized_ms,3.78,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,NumPy Vectorized,NumPy
+10,NumPy_Vectorized_ms,3.94,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,NumPy Vectorized,NumPy
+11,NumPy_Vectorized_ms,4.14,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,NumPy Vectorized,NumPy
+12,NumPy_Vectorized_ms,3.78,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,NumPy Vectorized,NumPy
+13,NumPy_Vectorized_ms,3.73,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,NumPy Vectorized,NumPy
+14,NumPy_Vectorized_ms,3.82,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,NumPy Vectorized,NumPy
+15,NumPy_Vectorized_ms,3.88,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,NumPy Vectorized,NumPy
+16,NumPy_Vectorized_ms,3.42,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,NumPy Vectorized,NumPy
+17,NumPy_Vectorized_ms,4.1,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,NumPy Vectorized,NumPy
+18,NumPy_Vectorized_ms,4.56,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,NumPy Vectorized,NumPy
+19,NumPy_Vectorized_ms,4.1,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,NumPy Vectorized,NumPy
+20,NumPy_Vectorized_ms,3.33,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,NumPy Vectorized,NumPy
+21,NumPy_Vectorized_ms,3.85,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,NumPy Vectorized,NumPy
+22,NumPy_Vectorized_ms,3.22,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,NumPy Vectorized,NumPy
+23,NumPy_Vectorized_ms,3.2,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,NumPy Vectorized,NumPy
+24,NumPy_Vectorized_ms,4.04,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,NumPy Vectorized,NumPy
+25,NumPy_Vectorized_ms,3.85,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,NumPy Vectorized,NumPy
+26,NumPy_Vectorized_ms,3.59,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,NumPy Vectorized,NumPy
+27,NumPy_Vectorized_ms,3.11,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,NumPy Vectorized,NumPy
+28,NumPy_Vectorized_ms,3.39,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,NumPy Vectorized,NumPy
+29,NumPy_Vectorized_ms,3.88,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,NumPy Vectorized,NumPy
+30,NumPy_Vectorized_ms,3.83,skala2_1m,Skala 2 (N = 1.000.000),N = 1.000.000,1000000,NumPy Vectorized,NumPy

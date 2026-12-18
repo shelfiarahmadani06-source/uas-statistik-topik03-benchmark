@@ -1,0 +1,721 @@
+{
+  "project": "UAS Statistik — Topik 03 (2 Skala Input, Kelompok 4 Orang)",
+  "team_members": [
+    {
+      "nomor": 1,
+      "nama": "Shelfia Rahmadani",
+      "nim": "12550120335",
+      "peran": "Benchmark & Data Engineer",
+      "fokus_tugas": "Validasi protokol benchmark & struktur data"
+    },
+    {
+      "nomor": 2,
+      "nama": "Dian Fajar",
+      "nim": "12550111178",
+      "peran": "Statistical Analyst",
+      "fokus_tugas": "Uji asumsi (Shapiro-Wilk/Levene) & ANOVA/Kruskal-Wallis/Pairwise"
+    },
+    {
+      "nomor": 3,
+      "nama": "M. Musthofa Masyhur",
+      "nim": "12550111055",
+      "peran": "Technical Writer & Interpreter",
+      "fokus_tugas": "Interpretasi praktis, effect size, & penyusunan laporan ilmiah"
+    },
+    {
+      "nomor": 4,
+      "nama": "M. Hasnul Abdy Irman",
+      "nim": "12550111175",
+      "peran": "EDA, Viz & Reproducibility",
+      "fokus_tugas": "Statistik deskriptif, outlier/boxplot, 95% CI, & uji konsistensi 2 skala"
+    }
+  ],
+  "environment": {
+    "os_name": "Windows",
+    "os_release": "11",
+    "architecture": "AMD64",
+    "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "python_version": "3.13.7",
+    "numpy_version": "2.5.5",
+    "pandas_version": "3.1.2",
+    "scipy_version": "1.18.1"
+  },
+  "scales": {
+    "skala1_100k": {
+      "validation": {
+        "scale_key": "skala1_100k",
+        "scale_label": "Skala 1 (N = 100.000)",
+        "row_count": 30,
+        "expected_rows": 30,
+        "columns_present": [
+          "Run",
+          "For_Loop_ms",
+          "List_Comprehension_ms",
+          "NumPy_Vectorized_ms"
+        ],
+        "missing_values": {
+          "Run": 0,
+          "For_Loop_ms": 0,
+          "List_Comprehension_ms": 0,
+          "NumPy_Vectorized_ms": 0
+        },
+        "duplicate_runs": 0,
+        "non_positive_values": {
+          "For_Loop_ms": 0,
+          "List_Comprehension_ms": 0,
+          "NumPy_Vectorized_ms": 0
+        },
+        "numeric_dtypes_valid": true,
+        "is_valid": true,
+        "notes": [
+          "Validasi lulus penuh: 30 pengulangan unik, 0 missing value, seluruh nilai > 0 ms."
+        ]
+      },
+      "descriptives": [
+        {
+          "scale_key": "skala1_100k",
+          "scale_label": "Skala 1 (N = 100.000)",
+          "method_col": "For_Loop_ms",
+          "method_label": "For-Loop Native",
+          "n": 30,
+          "mean": 14.626333333333337,
+          "median": 14.635,
+          "sd": 0.7013704974638182,
+          "variance": 0.49192057471264383,
+          "minimum": 12.6,
+          "q1": 14.27,
+          "q3": 15.0975,
+          "maximum": 15.83,
+          "iqr": 0.8275000000000006,
+          "skewness": -0.671028210676581,
+          "ci_lower": 14.364437285439266,
+          "ci_upper": 14.888229381227408,
+          "margin_of_error": 0.26189604789407117,
+          "cv_percent": 4.795258534587055,
+          "lower_fence": 13.028749999999999,
+          "upper_fence": 16.33875,
+          "outlier_count": 1,
+          "outlier_runs": "19"
+        },
+        {
+          "scale_key": "skala1_100k",
+          "scale_label": "Skala 1 (N = 100.000)",
+          "method_col": "List_Comprehension_ms",
+          "method_label": "List Comprehension",
+          "n": 30,
+          "mean": 11.059666666666667,
+          "median": 11.08,
+          "sd": 0.5947267314132358,
+          "variance": 0.35369988505747113,
+          "minimum": 10.04,
+          "q1": 10.665000000000001,
+          "q3": 11.36,
+          "maximum": 12.33,
+          "iqr": 0.6949999999999985,
+          "skewness": 0.4358748694126369,
+          "ci_lower": 10.837592055462878,
+          "ci_upper": 11.281741277870456,
+          "margin_of_error": 0.2220746112037886,
+          "cv_percent": 5.377438121220373,
+          "lower_fence": 9.622500000000002,
+          "upper_fence": 12.402499999999996,
+          "outlier_count": 0,
+          "outlier_runs": "-"
+        },
+        {
+          "scale_key": "skala1_100k",
+          "scale_label": "Skala 1 (N = 100.000)",
+          "method_col": "NumPy_Vectorized_ms",
+          "method_label": "NumPy Vectorized",
+          "n": 30,
+          "mean": 0.4338666666666667,
+          "median": 0.4325,
+          "sd": 0.05348395397998669,
+          "variance": 0.002860533333333334,
+          "minimum": 0.339,
+          "q1": 0.388,
+          "q3": 0.48175,
+          "maximum": 0.522,
+          "iqr": 0.09375,
+          "skewness": -0.015679239978175052,
+          "ci_lower": 0.4138954300324518,
+          "ci_upper": 0.45383790330088153,
+          "margin_of_error": 0.01997123663421484,
+          "cv_percent": 12.327278882910269,
+          "lower_fence": 0.247375,
+          "upper_fence": 0.622375,
+          "outlier_count": 0,
+          "outlier_runs": "-"
+        }
+      ],
+      "inferential": {
+        "scale_key": "skala1_100k",
+        "scale_label": "Skala 1 (N = 100.000)",
+        "alpha": 0.05,
+        "h0_statement": "H0: μ_loop = μ_comp = μ_numpy (tidak terdapat perbedaan signifikan rata-rata waktu komputasi di antara ketiga metode).",
+        "h1_statement": "H1: Minimal terdapat satu metode dengan rata-rata waktu komputasi yang berbeda signifikan.",
+        "normality_results": [
+          {
+            "method_col": "For_Loop_ms",
+            "method_label": "For-Loop Native",
+            "statistic_w": 0.9668544455736356,
+            "p_value": 0.45706974861465094,
+            "is_normal": true
+          },
+          {
+            "method_col": "List_Comprehension_ms",
+            "method_label": "List Comprehension",
+            "statistic_w": 0.9669591064605121,
+            "p_value": 0.4596643575892956,
+            "is_normal": true
+          },
+          {
+            "method_col": "NumPy_Vectorized_ms",
+            "method_label": "NumPy Vectorized",
+            "statistic_w": 0.9593153147117341,
+            "p_value": 0.2975075981949111,
+            "is_normal": true
+          }
+        ],
+        "all_normal": true,
+        "homogeneity_result": {
+          "statistic": 19.17295357241141,
+          "p_value": 1.26268676259255e-07,
+          "is_homogeneous": false
+        },
+        "selected_method": "Kruskal-Wallis",
+        "selection_rationale": "Asumsi One-Way ANOVA tidak terpenuhi karena homogenitas varians tidak terpenuhi (Levene p = 1.26e-07), sehingga dipilih uji non-parametrik Kruskal-Wallis.",
+        "primary_test": {
+          "test_name": "Kruskal-Wallis",
+          "statistic_name": "H",
+          "statistic_value": 79.12413566019099,
+          "df_label": "2",
+          "critical_value": 5.991464547107979,
+          "p_value": 6.582824073726984e-18,
+          "alpha": 0.05,
+          "decision": "Tolak H0"
+        },
+        "reference_anova": {
+          "test_name": "One-Way ANOVA",
+          "statistic_name": "F",
+          "statistic_value": 5781.888742833963,
+          "df_label": "(2, 87)",
+          "critical_value": 3.10129575666719,
+          "p_value": 3.0384283222901407e-93,
+          "alpha": 0.05,
+          "decision": "Tolak H0"
+        },
+        "reference_kruskal": {
+          "test_name": "Kruskal-Wallis",
+          "statistic_name": "H",
+          "statistic_value": 79.12413566019099,
+          "df_label": "2",
+          "critical_value": 5.991464547107979,
+          "p_value": 6.582824073726984e-18,
+          "alpha": 0.05,
+          "decision": "Tolak H0"
+        },
+        "comp_vs_loop_diff_shapiro_p": 0.05338714213755314,
+        "comp_vs_loop_wilcoxon_two_sided": {
+          "comparison_label": "List Comprehension vs. For-Loop",
+          "test_name": "Wilcoxon Signed-Rank",
+          "alternative": "two-sided (μ_comp != μ_loop)",
+          "statistic_name": "W",
+          "statistic_value": 0.0,
+          "df": null,
+          "critical_value": null,
+          "p_value": 1.7311263949197288e-06,
+          "p_adjusted": null,
+          "decision": "Tolak H0"
+        },
+        "comp_vs_loop_wilcoxon_one_sided": {
+          "comparison_label": "List Comprehension vs. For-Loop",
+          "test_name": "Wilcoxon Signed-Rank",
+          "alternative": "one-sided (μ_comp < μ_loop)",
+          "statistic_name": "W",
+          "statistic_value": 0.0,
+          "df": null,
+          "critical_value": null,
+          "p_value": 8.655631974598644e-07,
+          "p_adjusted": null,
+          "decision": "Tolak H0"
+        },
+        "comp_vs_loop_paired_t": {
+          "comparison_label": "List Comprehension vs. For-Loop",
+          "test_name": "Paired t-test",
+          "alternative": "two-sided (μ_comp != μ_loop)",
+          "statistic_name": "t",
+          "statistic_value": -22.44329899314638,
+          "df": 29,
+          "critical_value": 2.045229642132704,
+          "p_value": 7.06483808275726e-20,
+          "p_adjusted": null,
+          "decision": "Tolak H0"
+        },
+        "posthoc_bonferroni": [
+          {
+            "comparison_label": "For-Loop vs. List Comprehension",
+            "test_name": "Wilcoxon Signed-Rank (Bonferroni)",
+            "alternative": "two-sided",
+            "statistic_name": "W",
+            "statistic_value": 0.0,
+            "df": null,
+            "critical_value": null,
+            "p_value": 1.7311263949197288e-06,
+            "p_adjusted": 5.193379184759186e-06,
+            "decision": "Tolak H0"
+          },
+          {
+            "comparison_label": "For-Loop vs. NumPy Vectorized",
+            "test_name": "Wilcoxon Signed-Rank (Bonferroni)",
+            "alternative": "two-sided",
+            "statistic_name": "W",
+            "statistic_value": 0.0,
+            "df": null,
+            "critical_value": null,
+            "p_value": 1.7333066441991056e-06,
+            "p_adjusted": 5.1999199325973165e-06,
+            "decision": "Tolak H0"
+          },
+          {
+            "comparison_label": "List Comprehension vs. NumPy Vectorized",
+            "test_name": "Wilcoxon Signed-Rank (Bonferroni)",
+            "alternative": "two-sided",
+            "statistic_name": "W",
+            "statistic_value": 0.0,
+            "df": null,
+            "critical_value": null,
+            "p_value": 1.862645149230957e-09,
+            "p_adjusted": 5.587935447692871e-09,
+            "decision": "Tolak H0"
+          }
+        ],
+        "posthoc_tukey": [
+          {
+            "comparison_label": "For-Loop vs. List Comprehension",
+            "test_name": "Tukey HSD (Pembanding Parametrik)",
+            "alternative": "two-sided",
+            "statistic_name": "Mean Diff (ms)",
+            "statistic_value": 3.56666666666667,
+            "df": 87,
+            "critical_value": null,
+            "p_value": 2.220446049250313e-15,
+            "p_adjusted": 2.220446049250313e-15,
+            "decision": "Tolak H0"
+          },
+          {
+            "comparison_label": "For-Loop vs. NumPy Vectorized",
+            "test_name": "Tukey HSD (Pembanding Parametrik)",
+            "alternative": "two-sided",
+            "statistic_name": "Mean Diff (ms)",
+            "statistic_value": 14.19246666666667,
+            "df": 87,
+            "critical_value": null,
+            "p_value": 2.220446049250313e-15,
+            "p_adjusted": 2.220446049250313e-15,
+            "decision": "Tolak H0"
+          },
+          {
+            "comparison_label": "List Comprehension vs. NumPy Vectorized",
+            "test_name": "Tukey HSD (Pembanding Parametrik)",
+            "alternative": "two-sided",
+            "statistic_name": "Mean Diff (ms)",
+            "statistic_value": 10.6258,
+            "df": 87,
+            "critical_value": null,
+            "p_value": 2.220446049250313e-15,
+            "p_adjusted": 2.220446049250313e-15,
+            "decision": "Tolak H0"
+          }
+        ],
+        "sensitivity_check": {
+          "removed_outlier_runs": [
+            19
+          ],
+          "kruskal_h_without_outliers": 76.45802918045037,
+          "kruskal_p_without_outliers": 2.4966054536758197e-17,
+          "decision_consistent": true
+        }
+      },
+      "practical_impact": {
+        "scale_key": "skala1_100k",
+        "scale_label": "Skala 1 (N = 100.000)",
+        "savings_numpy_vs_loop_pct": 97.0336607488776,
+        "savings_numpy_vs_comp_pct": 96.0770366798276,
+        "savings_comp_vs_loop_pct": 24.38524123156865,
+        "speedup_numpy_vs_loop": 33.71158574062693,
+        "speedup_numpy_vs_comp": 25.490934234787954,
+        "speedup_comp_vs_loop": 1.322493143253263,
+        "cohens_d_loop_vs_comp_pooled": 5.485166055015393,
+        "cohens_dz_loop_vs_comp_paired": 4.097567041126419,
+        "cohens_d_loop_vs_numpy_pooled": 28.534241087082567,
+        "cohens_d_comp_vs_numpy_pooled": 25.165761117194712,
+        "eta_squared_anova": 0.9925326871870125,
+        "epsilon_squared_kruskal": 0.8864843179332297
+      }
+    },
+    "skala2_1m": {
+      "validation": {
+        "scale_key": "skala2_1m",
+        "scale_label": "Skala 2 (N = 1.000.000)",
+        "row_count": 30,
+        "expected_rows": 30,
+        "columns_present": [
+          "Run",
+          "For_Loop_ms",
+          "List_Comprehension_ms",
+          "NumPy_Vectorized_ms"
+        ],
+        "missing_values": {
+          "Run": 0,
+          "For_Loop_ms": 0,
+          "List_Comprehension_ms": 0,
+          "NumPy_Vectorized_ms": 0
+        },
+        "duplicate_runs": 0,
+        "non_positive_values": {
+          "For_Loop_ms": 0,
+          "List_Comprehension_ms": 0,
+          "NumPy_Vectorized_ms": 0
+        },
+        "numeric_dtypes_valid": true,
+        "is_valid": true,
+        "notes": [
+          "Validasi lulus penuh: 30 pengulangan unik, 0 missing value, seluruh nilai > 0 ms."
+        ]
+      },
+      "descriptives": [
+        {
+          "scale_key": "skala2_1m",
+          "scale_label": "Skala 2 (N = 1.000.000)",
+          "method_col": "For_Loop_ms",
+          "method_label": "For-Loop Native",
+          "n": 30,
+          "mean": 148.83700000000002,
+          "median": 149.695,
+          "sd": 6.347750158045408,
+          "variance": 40.29393206896551,
+          "minimum": 123.84,
+          "q1": 148.495,
+          "q3": 152.91,
+          "maximum": 155.59,
+          "iqr": 4.414999999999992,
+          "skewness": -2.388560589576673,
+          "ci_lower": 146.46671113637865,
+          "ci_upper": 151.2072888636214,
+          "margin_of_error": 2.3702888636213553,
+          "cv_percent": 4.264900634953276,
+          "lower_fence": 141.8725,
+          "upper_fence": 159.53249999999997,
+          "outlier_count": 3,
+          "outlier_runs": "9, 16, 17"
+        },
+        {
+          "scale_key": "skala2_1m",
+          "scale_label": "Skala 2 (N = 1.000.000)",
+          "method_col": "List_Comprehension_ms",
+          "method_label": "List Comprehension",
+          "n": 30,
+          "mean": 112.29333333333334,
+          "median": 111.395,
+          "sd": 5.098232508688053,
+          "variance": 25.99197471264368,
+          "minimum": 104.8,
+          "q1": 108.935,
+          "q3": 115.45750000000001,
+          "maximum": 122.82,
+          "iqr": 6.522500000000008,
+          "skewness": 0.596606874719756,
+          "ci_lower": 110.38962202796958,
+          "ci_upper": 114.1970446386971,
+          "margin_of_error": 1.9037113053637627,
+          "cv_percent": 4.540102566511565,
+          "lower_fence": 99.15124999999999,
+          "upper_fence": 125.24125000000002,
+          "outlier_count": 0,
+          "outlier_runs": "-"
+        },
+        {
+          "scale_key": "skala2_1m",
+          "scale_label": "Skala 2 (N = 1.000.000)",
+          "method_col": "NumPy_Vectorized_ms",
+          "method_label": "NumPy Vectorized",
+          "n": 30,
+          "mean": 3.783666666666666,
+          "median": 3.825,
+          "sd": 0.379813777721565,
+          "variance": 0.14425850574712637,
+          "minimum": 3.11,
+          "q1": 3.44,
+          "q3": 4.04,
+          "maximum": 4.68,
+          "iqr": 0.6000000000000001,
+          "skewness": 0.24365762574355324,
+          "ci_lower": 3.641841871240157,
+          "ci_upper": 3.9254914620931753,
+          "margin_of_error": 0.1418247954265093,
+          "cv_percent": 10.03824626169232,
+          "lower_fence": 2.54,
+          "upper_fence": 4.94,
+          "outlier_count": 0,
+          "outlier_runs": "-"
+        }
+      ],
+      "inferential": {
+        "scale_key": "skala2_1m",
+        "scale_label": "Skala 2 (N = 1.000.000)",
+        "alpha": 0.05,
+        "h0_statement": "H0: μ_loop = μ_comp = μ_numpy (tidak terdapat perbedaan signifikan rata-rata waktu komputasi di antara ketiga metode).",
+        "h1_statement": "H1: Minimal terdapat satu metode dengan rata-rata waktu komputasi yang berbeda signifikan.",
+        "normality_results": [
+          {
+            "method_col": "For_Loop_ms",
+            "method_label": "For-Loop Native",
+            "statistic_w": 0.7740626821802916,
+            "p_value": 2.2860964138152814e-05,
+            "is_normal": false
+          },
+          {
+            "method_col": "List_Comprehension_ms",
+            "method_label": "List Comprehension",
+            "statistic_w": 0.9407896901628391,
+            "p_value": 0.0955249388076298,
+            "is_normal": true
+          },
+          {
+            "method_col": "NumPy_Vectorized_ms",
+            "method_label": "NumPy Vectorized",
+            "statistic_w": 0.9598000490168597,
+            "p_value": 0.3061479478502729,
+            "is_normal": true
+          }
+        ],
+        "all_normal": false,
+        "homogeneity_result": {
+          "statistic": 11.575756171312891,
+          "p_value": 3.487404265106661e-05,
+          "is_homogeneous": false
+        },
+        "selected_method": "Kruskal-Wallis",
+        "selection_rationale": "Asumsi One-Way ANOVA tidak terpenuhi karena normalitas dilanggar pada For-Loop Native dan homogenitas varians tidak terpenuhi (Levene p = 3.49e-05), sehingga dipilih uji non-parametrik Kruskal-Wallis.",
+        "primary_test": {
+          "test_name": "Kruskal-Wallis",
+          "statistic_name": "H",
+          "statistic_value": 79.12478700022227,
+          "df_label": "2",
+          "critical_value": 5.991464547107979,
+          "p_value": 6.580680594360335e-18,
+          "alpha": 0.05,
+          "decision": "Tolak H0"
+        },
+        "reference_anova": {
+          "test_name": "One-Way ANOVA",
+          "statistic_name": "F",
+          "statistic_value": 7711.163301403059,
+          "df_label": "(2, 87)",
+          "critical_value": 3.10129575666719,
+          "p_value": 1.1975524041451646e-98,
+          "alpha": 0.05,
+          "decision": "Tolak H0"
+        },
+        "reference_kruskal": {
+          "test_name": "Kruskal-Wallis",
+          "statistic_name": "H",
+          "statistic_value": 79.12478700022227,
+          "df_label": "2",
+          "critical_value": 5.991464547107979,
+          "p_value": 6.580680594360335e-18,
+          "alpha": 0.05,
+          "decision": "Tolak H0"
+        },
+        "comp_vs_loop_diff_shapiro_p": 0.15041430410291462,
+        "comp_vs_loop_wilcoxon_two_sided": {
+          "comparison_label": "List Comprehension vs. For-Loop",
+          "test_name": "Wilcoxon Signed-Rank",
+          "alternative": "two-sided (μ_comp != μ_loop)",
+          "statistic_name": "W",
+          "statistic_value": 0.0,
+          "df": null,
+          "critical_value": null,
+          "p_value": 1.862645149230957e-09,
+          "p_adjusted": null,
+          "decision": "Tolak H0"
+        },
+        "comp_vs_loop_wilcoxon_one_sided": {
+          "comparison_label": "List Comprehension vs. For-Loop",
+          "test_name": "Wilcoxon Signed-Rank",
+          "alternative": "one-sided (μ_comp < μ_loop)",
+          "statistic_name": "W",
+          "statistic_value": 0.0,
+          "df": null,
+          "critical_value": null,
+          "p_value": 9.313225746154785e-10,
+          "p_adjusted": null,
+          "decision": "Tolak H0"
+        },
+        "comp_vs_loop_paired_t": {
+          "comparison_label": "List Comprehension vs. For-Loop",
+          "test_name": "Paired t-test",
+          "alternative": "two-sided (μ_comp != μ_loop)",
+          "statistic_name": "t",
+          "statistic_value": -28.687756578961025,
+          "df": 29,
+          "critical_value": 2.045229642132704,
+          "p_value": 7.718193359178227e-23,
+          "p_adjusted": null,
+          "decision": "Tolak H0"
+        },
+        "posthoc_bonferroni": [
+          {
+            "comparison_label": "For-Loop vs. List Comprehension",
+            "test_name": "Wilcoxon Signed-Rank (Bonferroni)",
+            "alternative": "two-sided",
+            "statistic_name": "W",
+            "statistic_value": 0.0,
+            "df": null,
+            "critical_value": null,
+            "p_value": 1.862645149230957e-09,
+            "p_adjusted": 5.587935447692871e-09,
+            "decision": "Tolak H0"
+          },
+          {
+            "comparison_label": "For-Loop vs. NumPy Vectorized",
+            "test_name": "Wilcoxon Signed-Rank (Bonferroni)",
+            "alternative": "two-sided",
+            "statistic_name": "W",
+            "statistic_value": 0.0,
+            "df": null,
+            "critical_value": null,
+            "p_value": 1.862645149230957e-09,
+            "p_adjusted": 5.587935447692871e-09,
+            "decision": "Tolak H0"
+          },
+          {
+            "comparison_label": "List Comprehension vs. NumPy Vectorized",
+            "test_name": "Wilcoxon Signed-Rank (Bonferroni)",
+            "alternative": "two-sided",
+            "statistic_name": "W",
+            "statistic_value": 0.0,
+            "df": null,
+            "critical_value": null,
+            "p_value": 1.862645149230957e-09,
+            "p_adjusted": 5.587935447692871e-09,
+            "decision": "Tolak H0"
+          }
+        ],
+        "posthoc_tukey": [
+          {
+            "comparison_label": "For-Loop vs. List Comprehension",
+            "test_name": "Tukey HSD (Pembanding Parametrik)",
+            "alternative": "two-sided",
+            "statistic_name": "Mean Diff (ms)",
+            "statistic_value": 36.54366666666668,
+            "df": 87,
+            "critical_value": null,
+            "p_value": 2.220446049250313e-15,
+            "p_adjusted": 2.220446049250313e-15,
+            "decision": "Tolak H0"
+          },
+          {
+            "comparison_label": "For-Loop vs. NumPy Vectorized",
+            "test_name": "Tukey HSD (Pembanding Parametrik)",
+            "alternative": "two-sided",
+            "statistic_name": "Mean Diff (ms)",
+            "statistic_value": 145.05333333333334,
+            "df": 87,
+            "critical_value": null,
+            "p_value": 2.220446049250313e-15,
+            "p_adjusted": 2.220446049250313e-15,
+            "decision": "Tolak H0"
+          },
+          {
+            "comparison_label": "List Comprehension vs. NumPy Vectorized",
+            "test_name": "Tukey HSD (Pembanding Parametrik)",
+            "alternative": "two-sided",
+            "statistic_name": "Mean Diff (ms)",
+            "statistic_value": 108.50966666666667,
+            "df": 87,
+            "critical_value": null,
+            "p_value": 2.220446049250313e-15,
+            "p_adjusted": 2.220446049250313e-15,
+            "decision": "Tolak H0"
+          }
+        ],
+        "sensitivity_check": {
+          "removed_outlier_runs": [
+            9,
+            16,
+            17
+          ],
+          "kruskal_h_without_outliers": 71.12516373819956,
+          "kruskal_p_without_outliers": 3.592253131285843e-16,
+          "decision_consistent": true
+        }
+      },
+      "practical_impact": {
+        "scale_key": "skala2_1m",
+        "scale_label": "Skala 2 (N = 1.000.000)",
+        "savings_numpy_vs_loop_pct": 97.45784538342839,
+        "savings_numpy_vs_comp_pct": 96.63055093801948,
+        "savings_comp_vs_loop_pct": 24.552810569056536,
+        "speedup_numpy_vs_loop": 39.33671042198926,
+        "speedup_numpy_vs_comp": 29.67844242797992,
+        "speedup_comp_vs_loop": 1.3254304203277132,
+        "cohens_d_loop_vs_comp_pooled": 6.347701819755653,
+        "cohens_dz_loop_vs_comp_paired": 5.237643800838062,
+        "cohens_d_loop_vs_numpy_pooled": 32.2586994197713,
+        "cohens_d_comp_vs_numpy_pooled": 30.016629784588197,
+        "eta_squared_anova": 0.9943904721186118,
+        "epsilon_squared_kruskal": 0.886491804600256
+      }
+    }
+  },
+  "scalability_cross_scale": {
+    "input_growth_ratio": 10.0,
+    "decision_skala1": "Tolak H0",
+    "decision_skala2": "Tolak H0",
+    "decisions_consistent": true,
+    "pairwise_decisions_consistent": true,
+    "speedup_numpy_vs_loop_skala1": 33.71158574062693,
+    "speedup_numpy_vs_loop_skala2": 39.33671042198926,
+    "speedup_gain_pct": 16.686028134782486,
+    "savings_skala1_pct": 97.0336607488776,
+    "savings_skala2_pct": 97.45784538342839,
+    "method_trends": [
+      {
+        "method_col": "For_Loop_ms",
+        "method_label": "For-Loop Native",
+        "mean_skala1_ms": 14.626333333333337,
+        "mean_skala2_ms": 148.83700000000002,
+        "growth_factor": 10.17596116593359,
+        "expected_linear_factor": 10.0,
+        "cv_skala1_pct": 4.795258534587055,
+        "cv_skala2_pct": 4.264900634953276,
+        "cv_delta_pct": -0.5303578996337794
+      },
+      {
+        "method_col": "List_Comprehension_ms",
+        "method_label": "List Comprehension",
+        "mean_skala1_ms": 11.059666666666667,
+        "mean_skala2_ms": 112.29333333333334,
+        "growth_factor": 10.153410289641037,
+        "expected_linear_factor": 10.0,
+        "cv_skala1_pct": 5.377438121220373,
+        "cv_skala2_pct": 4.540102566511565,
+        "cv_delta_pct": -0.8373355547088082
+      },
+      {
+        "method_col": "NumPy_Vectorized_ms",
+        "method_label": "NumPy Vectorized",
+        "mean_skala1_ms": 0.4338666666666667,
+        "mean_skala2_ms": 3.783666666666666,
+        "growth_factor": 8.720805162876458,
+        "expected_linear_factor": 10.0,
+        "cv_skala1_pct": 12.327278882910269,
+        "cv_skala2_pct": 10.03824626169232,
+        "cv_delta_pct": -2.289032621217949
+      }
+    ],
+    "synthesis_narrative": "Keputusan statistik KONSISTEN pada kedua skala (Tolak H0, α = 0,05; Kruskal-Wallis p = 6,58e-18 pada N=100.000 dan p = 6,58e-18 pada N=1.000.000; uji lanjut List Comp vs. For-Loop juga konsisten Tolak H0). Saat input naik 10× lipat, waktu For-Loop meningkat 10,18× dan List Comp 10,15× (skala linear ~10×), sedangkan NumPy hanya meningkat 8,72× (sub-linear karena amortisasi fixed overhead pemanggilan C/SIMD). Akibatnya, faktor speedup NumPy terhadap For-Loop naik dari 33,71× (hemat 97,03%) menjadi 39,34× (hemat 97,46%), atau menguat sebesar +16,69%. Pola variabilitas relatif (CV) tetap rendah (<13%) di kedua skala, dengan NumPy menurun dari CV 12,33% menjadi 10,04% karena noise timer makin teredam pada beban besar."
+  }
+}
