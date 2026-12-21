@@ -1,7 +1,7 @@
 """Modul referensi benchmarking OOP dengan Strategy Pattern (Tugas Anggota 1).
 
 Digunakan untuk:
-1. Mendokumentasikan protokol eksperimen secara reproducible (warm-up, fixed seed, time.perf_counter).
+1. protokol eksperimen secara reproducible (warm-up, fixed seed, time.perf_counter).
 2. Mencatat spesifikasi hardware/software lingkungan uji secara otomatis.
 3. Opsional menjalankan live benchmark baru jika diinginkan melalui flag CLI --run-live-benchmark.
 """
@@ -21,7 +21,7 @@ import scipy
 
 @dataclass(frozen=True)
 class SystemEnvironmentInfo:
-    """Metadata lingkungan komputasi untuk dokumentasi Bab 3 Metodologi."""
+    """Metadata lingkungan komputasi (OS, arsitektur, prosesor, versi Python & library)."""
     os_name: str
     os_release: str
     architecture: str
